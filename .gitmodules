@@ -1,0 +1,4 @@
+[submodule "sglang"]
+	path = sglang
+	url = git@github.com:devbali/plain-sglang.git
+	branch = uccl-p2p-impl
